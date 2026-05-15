@@ -1,0 +1,28 @@
+body {
+    background-color: #1a472a;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+.game-container {
+    margin: auto;
+    width: 400px;
+}
+
+#spin-btn {
+    background-color: #d4af37;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#spin-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
